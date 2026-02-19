@@ -174,8 +174,10 @@ proxy-groups:
   - {name: 德国策略, <<: *UrlTest, filter: *FilterDE}
   
   - {name: 香港选择, type: select, include-all-providers: true, filter: *FilterHK}
+  - {name: 台湾选择, type: select, include-all-providers: true, filter: *FilterTW}
   
   - {name: 香港策略, type: fallback, proxies: [香港选择, 香港测速]}
+  - {name: 台湾策略, type: fallback, proxies: [台湾选择, 台湾测速]}
 
 # 订阅规则
 rule-providers:
