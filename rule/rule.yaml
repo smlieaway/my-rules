@@ -164,7 +164,7 @@ proxy-groups:
   - {name: 兜底后备策略, type: select, proxies: [香港策略, 台湾策略, 日本策略, 韩国策略, 新国策略, 美国策略, 英国策略, 法国策略, 德国策略, 全球选择]}
   
   - {name: 香港测速, <<: *UrlTest, filter: *FilterHK}
-  - {name: 台湾策略, <<: *UrlTest, filter: *FilterTW}
+  - {name: 台湾测速, <<: *UrlTest, filter: *FilterTW}
   - {name: 日本策略, <<: *UrlTest, filter: *FilterJP}
   - {name: 韩国策略, <<: *UrlTest, filter: *FilterKR}
   - {name: 新国策略, <<: *UrlTest, filter: *FilterSG}
