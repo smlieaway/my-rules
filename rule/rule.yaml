@@ -94,27 +94,27 @@ NodeParam: &NodeParam {type: http, interval: 3600, proxy: DIRECT, health-check: 
 # 锚点 - 节点订阅
 proxy-providers: 
   Matcha:
-    url: 'https://1.mizuki.su/moscow?token=e4b3557bb43b14e80daa1ae02066ed91'
+    url: ''
     <<: *NodeParam
     path: './proxy_providers/机场名称1.yaml'
     override:
       additional-prefix: "[Matcha] " # 为订阅节点添加机场名称前缀
   良心:
-    url: 'https://liangxin.xyz/api/v1/liangxin?OwO=29d0fc4a4ab3b2f5a53dce3f03b4cd06'
+    url: ''
     <<: *NodeParam
     path: './proxy_providers/机场名称2.yaml'
     override:
       additional-prefix: "[良心] " # 为订阅节点添加机场名称前缀
       
   星链:
-    url: 'https://rssstarlink.ei38d3if3.xyz/s/c6523bcb688e25e5cad5761190e52774'
+    url: ''
     <<: *NodeParam
     path: './proxy_providers/机场名称3.yaml'
     override:
       additional-prefix: "[星链] " # 为订阅节点添加机场名称前缀
       
   悦通:
-    url: 'https://sso.yuetoto.com/api/v2/avatar/1c1a850d66dd99ea72d46af5d8cd797e'
+    url: ''
     <<: *NodeParam
     path: './proxy_providers/机场名称4.yaml'
     override:
